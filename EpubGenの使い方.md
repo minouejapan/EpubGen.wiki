@@ -5,9 +5,9 @@
 > Delphi XE2で作成していますので、XE2以前のバージョンでは動作するかどうか不明です。
 
 ### 公開関数・変数
-    InitializeEpub(TEpubInfo)　：新しいEpubファイルの作成を準備します
-    EPubAddPage(TEpisInfo)　 　：１話分の情報を追加します
-    FinalizeEpub               : 追加した全ての情報を元に目次ファイルを構成してEPUBファイルを出力する
+> InitializeEpub(TEpubInfo)　：新しいEpubファイルの作成を準備します
+> EPubAddPage(TEpisInfo)　 　：１話分の情報を追加します
+> FinalizeEpub               : 追加した全ての情報を元に目次ファイルを構成してEPUBファイルを出力する
 
     ZipPath             ZIP.EXEのフルパス名を指定する（初期値は'zip.exe'）
                         zip.exeにパスが通っている場合は省略可
