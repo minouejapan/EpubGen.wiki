@@ -5,7 +5,7 @@
 > Delphi XE2で作成していますので、XE2以前のバージョンでは動作するかどうか不明です。
 
 ### 公開関数・変数
-> InitializeEpub(TEpubInfo)> ：新しいEpubファイルの作成を準備します
+> InitializeEpub(TEpubInfo)  ：新しいEpubファイルの作成を準備します
 
 > EPubAddPage(TEpisInfo)　 　：１話分の情報を追加します
 
